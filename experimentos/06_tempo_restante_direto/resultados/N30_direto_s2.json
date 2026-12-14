@@ -1,0 +1,66 @@
+{
+ "modelo": "N30_direto_s2",
+ "meta": {
+  "seed": 2,
+  "melhor_epoca": 17,
+  "val_loss": 3.0051274423498047,
+  "n_treino": 21864,
+  "n_val": 5466,
+  "batch": 128,
+  "valor_do_caso": false,
+  "log": "N30",
+  "variante": "direto"
+ },
+ "sint_proprio": {
+  "n_casos": 1000,
+  "n_prefixos": 11522,
+  "acc_proxima": 0.31444193716368685,
+  "direto": {
+   "n_prefixos": 11522,
+   "mae_d": 1.0245642733567284,
+   "erro_abs_mediano_d": 0.535220119688246,
+   "vies_d": -0.6321747249082592,
+   "pct_dentro_tolerancia": 0.47769484464502693,
+   "mae_inicio_d": 1.2844675690814837,
+   "mae_meio_d": 1.231913828790217,
+   "mae_fim_d": 0.6244360775163238
+  },
+  "soma_sufixo": {
+   "n_prefixos": 11522,
+   "mae_d": 1.3929186836930418,
+   "erro_abs_mediano_d": 0.7644581699371338,
+   "vies_d": -1.3601309833610638,
+   "pct_dentro_tolerancia": 0.36686339177226174,
+   "mae_inicio_d": 1.920941566053036,
+   "mae_meio_d": 1.6928773108284987,
+   "mae_fim_d": 0.7105384325744271
+  },
+  "segundos": 250.90334248542786
+ },
+ "sint_limpo": {
+  "n_casos": 1000,
+  "n_prefixos": 17456,
+  "acc_proxima": 0.6636686526122824,
+  "direto": {
+   "n_prefixos": 17456,
+   "mae_d": 0.9539920531782199,
+   "erro_abs_mediano_d": 0.4677618408203125,
+   "vies_d": -0.5469430340632082,
+   "pct_dentro_tolerancia": 0.5173006416131989,
+   "mae_inicio_d": 1.2338016692931884,
+   "mae_meio_d": 1.2052371019307992,
+   "mae_fim_d": 0.46708979131418277
+  },
+  "soma_sufixo": {
+   "n_prefixos": 17456,
+   "mae_d": 1.232208484412157,
+   "erro_abs_mediano_d": 0.6033266441910355,
+   "vies_d": -1.1809192704793303,
+   "pct_dentro_tolerancia": 0.43618240146654447,
+   "mae_inicio_d": 1.768969097148403,
+   "mae_meio_d": 1.5401883112139576,
+   "mae_fim_d": 0.4814186074369623
+  },
+  "segundos": 159.96350359916687
+ }
+}

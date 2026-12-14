@@ -1,0 +1,91 @@
+{
+ "teste": {
+  "n_prefixos": 10348,
+  "n_casos": 800,
+  "resto_real_medio_d": 14.591512093644656,
+  "resto_real_mediano_d": 11.750977442130722
+ },
+ "LSTM REAL_ref (psp3, 6.000 casos, 1 semente)": {
+  "mae_d": 8.343960366404232
+ },
+ "B0 média global | treino 6000 casos (igual ao LSTM)": {
+  "n_prefixos": 10348,
+  "mae_d": 10.470250783154416,
+  "erro_abs_mediano_d": 10.652975399630606,
+  "vies_d": -0.0708863294291053,
+  "pct_dentro_tolerancia": 0.02454580595284113,
+  "mae_inicio_d": 9.84290682033199,
+  "mae_meio_d": 9.176398979404233,
+  "mae_fim_d": 12.298944035409365
+ },
+ "B1 média por tamanho do prefixo | treino 6000 casos (igual ao LSTM)": {
+  "n_prefixos": 10348,
+  "mae_d": 8.79167707466653,
+  "erro_abs_mediano_d": 8.016796704048174,
+  "vies_d": 0.037835032090720803,
+  "pct_dentro_tolerancia": 0.023579435639737148,
+  "mae_inicio_d": 9.713251098023541,
+  "mae_meio_d": 9.35006929402752,
+  "mae_fim_d": 7.537083733657373
+ },
+ "B2 média por última atividade | treino 6000 casos (igual ao LSTM)": {
+  "n_prefixos": 10348,
+  "mae_d": 7.642120674051583,
+  "erro_abs_mediano_d": 6.815567316641225,
+  "vies_d": -0.04730722199430394,
+  "pct_dentro_tolerancia": 0.12301894085813683,
+  "mae_inicio_d": 9.597755550923399,
+  "mae_meio_d": 9.00611281713939,
+  "mae_fim_d": 4.788811642801199
+ },
+ "B3 sistema de transição (3 últimas) | treino 6000 casos (igual ao LSTM)": {
+  "n_prefixos": 10348,
+  "mae_d": 7.444923369221361,
+  "erro_abs_mediano_d": 6.7369881149303925,
+  "vies_d": -0.07019270336861412,
+  "pct_dentro_tolerancia": 0.135678391959799,
+  "mae_inicio_d": 9.519096571484866,
+  "mae_meio_d": 8.84790716496146,
+  "mae_fim_d": 4.465261966125223
+ },
+ "B0 média global | treino 21006 casos (2/3 iniciais)": {
+  "n_prefixos": 10348,
+  "mae_d": 10.571312517189085,
+  "erro_abs_mediano_d": 11.065726613310007,
+  "vies_d": 0.48633810762883445,
+  "pct_dentro_tolerancia": 0.022033243138770777,
+  "mae_inicio_d": 9.713112672191077,
+  "mae_meio_d": 9.186683757414572,
+  "mae_fim_d": 12.661908889898752
+ },
+ "B1 média por tamanho do prefixo | treino 21006 casos (2/3 iniciais)": {
+  "n_prefixos": 10348,
+  "mae_d": 8.911665164639716,
+  "erro_abs_mediano_d": 8.387197795028962,
+  "vies_d": 0.6100466096692229,
+  "pct_dentro_tolerancia": 0.023192887514495556,
+  "mae_inicio_d": 9.8176005090345,
+  "mae_meio_d": 9.392492089371169,
+  "mae_fim_d": 7.750990634149251
+ },
+ "B2 média por última atividade | treino 21006 casos (2/3 iniciais)": {
+  "n_prefixos": 10348,
+  "mae_d": 7.767833712974162,
+  "erro_abs_mediano_d": 6.970258851028675,
+  "vies_d": 0.5684046093841139,
+  "pct_dentro_tolerancia": 0.11944337069965211,
+  "mae_inicio_d": 9.69628358422259,
+  "mae_meio_d": 9.039089964714908,
+  "mae_fim_d": 5.032881706407472
+ },
+ "B3 sistema de transição (3 últimas) | treino 21006 casos (2/3 iniciais)": {
+  "n_prefixos": 10348,
+  "mae_d": 7.5770234120660085,
+  "erro_abs_mediano_d": 7.039299289965463,
+  "vies_d": 0.5801897411684447,
+  "pct_dentro_tolerancia": 0.13103981445689988,
+  "mae_inicio_d": 9.623478956445148,
+  "mae_meio_d": 8.901657641419138,
+  "mae_fim_d": 4.70075449536662
+ }
+}

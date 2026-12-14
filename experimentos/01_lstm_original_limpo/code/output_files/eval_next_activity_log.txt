@@ -1,0 +1,153 @@
+Using TensorFlow backend.
+divisor: 12505.9818711
+divisor2: 120647.887937
+total chars: 26, target chars: 27
+{0: u'\xa2', 1: u'\xa3', 2: u'\xa4', 3: u'\xa5', 4: u'\xa6', 5: u'\xa7', 6: u'\xa8', 7: u'\xa9', 8: u'\xaa', 9: u'\xab', 10: u'\xac', 11: u'\xad', 12: u'\xae', 13: u'\xaf', 14: u'\xb0', 15: u'\xb1', 16: u'\xb2', 17: u'\xb3', 18: u'\xb4', 19: u'\xb5', 20: u'\xb6', 21: u'\xb7', 22: u'\xb8', 23: u'\xb9', 24: u'\xba', 25: u'\xbb'}
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+15
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+16
+17
+18
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+19
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+20
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+21
+22
+! predicted, end case
+! predicted, end case
+! predicted, end case
+23
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+24
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+25
+! predicted, end case
+! predicted, end case
+! predicted, end case
+! predicted, end case
+26
+27
+! predicted, end case
+! predicted, end case
+! predicted, end case
+28
+! predicted, end case
+29
+30
+! predicted, end case
+31
+32
+33
+34
+35

@@ -1,0 +1,68 @@
+{
+ "teste": {
+  "n_prefixos": 17456,
+  "n_casos": 1000,
+  "resto_real_medio_d": 1.5565274827237583,
+  "resto_real_mediano_d": 1.053611111111111
+ },
+ "LSTM Keras 17/11 (escala corrigida)": {
+  "n_prefixos": 17456,
+  "mae_d": 1.0232717726677927,
+  "erro_abs_mediano_d": 0.40126503779569433,
+  "vies_d": -0.8900228349226909,
+  "pct_dentro_tolerancia": 0.5076191567369386,
+  "mae_inicio_d": 1.4188483307129907,
+  "mae_meio_d": 1.2778074472817043,
+  "mae_fim_d": 0.4409324328655861
+ },
+ "B0 média global": {
+  "n_prefixos": 17456,
+  "mae_d": 1.2618114024787406,
+  "erro_abs_mediano_d": 1.2634953703703704,
+  "vies_d": -0.02827627113334338,
+  "pct_dentro_tolerancia": 0.2501145737855179,
+  "mae_inicio_d": 1.3112966071156382,
+  "mae_meio_d": 1.186434645670947,
+  "mae_fim_d": 1.3018830819843557
+ },
+ "B1 média por tamanho do prefixo": {
+  "n_prefixos": 17456,
+  "mae_d": 1.1068891766181563,
+  "erro_abs_mediano_d": 0.8886884147367365,
+  "vies_d": -0.029677491548563167,
+  "pct_dentro_tolerancia": 0.2603116406966086,
+  "mae_inicio_d": 1.315834952388252,
+  "mae_meio_d": 1.2554218860411563,
+  "mae_fim_d": 0.7844596333823882
+ },
+ "B2 média por última atividade": {
+  "n_prefixos": 17456,
+  "mae_d": 1.0526697272470555,
+  "erro_abs_mediano_d": 0.8505255195750123,
+  "vies_d": -0.035267303701720175,
+  "pct_dentro_tolerancia": 0.31461961503208064,
+  "mae_inicio_d": 1.3176708650771798,
+  "mae_meio_d": 1.2432687528389827,
+  "mae_fim_d": 0.6414033568630122
+ },
+ "B3 sistema de transição (3 últimas)": {
+  "n_prefixos": 17456,
+  "mae_d": 1.0535683578117236,
+  "erro_abs_mediano_d": 0.8335547348491938,
+  "vies_d": -0.03455328827254611,
+  "pct_dentro_tolerancia": 0.3257905591200733,
+  "mae_inicio_d": 1.317013353763787,
+  "mae_meio_d": 1.2487348892117969,
+  "mae_fim_d": 0.6387278591158968
+ },
+ "B4 sistema de transição + valor do caso": {
+  "n_prefixos": 17456,
+  "mae_d": 0.9865030732031492,
+  "erro_abs_mediano_d": 0.574416456152931,
+  "vies_d": -0.047924333322107826,
+  "pct_dentro_tolerancia": 0.40639321723189736,
+  "mae_inicio_d": 1.2361705335294837,
+  "mae_meio_d": 1.1625410292522764,
+  "mae_fim_d": 0.60275403959101
+ }
+}

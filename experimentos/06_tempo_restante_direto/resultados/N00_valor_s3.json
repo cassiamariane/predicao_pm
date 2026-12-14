@@ -1,0 +1,40 @@
+{
+ "modelo": "N00_valor_s3",
+ "meta": {
+  "seed": 3,
+  "melhor_epoca": 26,
+  "val_loss": 0.9503600257527859,
+  "n_treino": 31124,
+  "n_val": 7780,
+  "batch": 128,
+  "valor_do_caso": true,
+  "log": "N00",
+  "variante": "valor"
+ },
+ "sint_proprio": {
+  "n_casos": 1000,
+  "n_prefixos": 17456,
+  "acc_proxima": 0.8412580201649863,
+  "direto": {
+   "n_prefixos": 17456,
+   "mae_d": 0.8736886262522982,
+   "erro_abs_mediano_d": 0.37977851019965275,
+   "vies_d": -0.5586647019284472,
+   "pct_dentro_tolerancia": 0.5303620531622365,
+   "mae_inicio_d": 1.157447740166493,
+   "mae_meio_d": 1.0793859444800784,
+   "mae_fim_d": 0.43161867988350877
+  },
+  "soma_sufixo": {
+   "n_prefixos": 17456,
+   "mae_d": 0.920792820087643,
+   "erro_abs_mediano_d": 0.43681917084587946,
+   "vies_d": -0.569120771847019,
+   "pct_dentro_tolerancia": 0.5302474793767186,
+   "mae_inicio_d": 1.251787157700591,
+   "mae_meio_d": 1.1436494153898598,
+   "mae_fim_d": 0.42312485867717475
+  },
+  "segundos": 54.58325171470642
+ }
+}

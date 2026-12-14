@@ -1,0 +1,134 @@
+{
+ "modelo": "N10_log_s3",
+ "meta": {
+  "modo_tempo": "log",
+  "seed": 3,
+  "melhor_epoca": 25,
+  "val_loss": 1.4203303168929962,
+  "n_treino": 27994,
+  "n_val": 6998,
+  "batch": 128
+ },
+ "escala": {
+  "modo": "log",
+  "t": 7.216280992716558,
+  "t2": 10.419392934844005
+ },
+ "sint_proprio": {
+  "n_predicoes": 16532,
+  "acc_sem_fim": 0.6003090394025238,
+  "acc_com_fim": 0.6175901282361481,
+  "acc_fim": 0.886,
+  "top3_sem_fim": 0.8694952356425444,
+  "mae_tempo_s": 10802.53961822472,
+  "mae_tempo_h": 3.000705449506867,
+  "mediana_dt_real_s": 1271.0,
+  "mediana_dt_pred_s": 1048.152587890625,
+  "mae_log10_tempo": 0.43730608311052305,
+  "spearman_tempo": 0.5989796283649103,
+  "mae_tempo_const_mediana_s": 11961.526332732423,
+  "acc_classe_majoritaria": 0.06682977079577646,
+  "por_k": {
+   "2": 0.765,
+   "3": 0.67,
+   "4": 0.555,
+   "5": 0.45,
+   "6": 0.501,
+   "7": 0.542,
+   "8": 0.537,
+   "9": 0.5845845845845846
+  },
+  "sufixo": {
+   "n_casos": 800,
+   "n_prefixos": 12441,
+   "dls": 0.5473711160348106,
+   "acc_1o_simbolo": 0.5984245639418053,
+   "len_real_media": 8.640864882244193,
+   "len_pred_media": 9.39538622297243,
+   "mae_tempo_restante_s": 99814.85571908328,
+   "mae_tempo_restante_d": 1.1552645337856862
+  },
+  "segundos": 732.0676877498627
+ },
+ "sint_limpo": {
+  "n_predicoes": 18456,
+  "acc_sem_fim": 0.796230522456462,
+  "acc_com_fim": 0.806837884698743,
+  "acc_fim": 0.992,
+  "top3_sem_fim": 0.9916361136571953,
+  "mae_tempo_s": 8400.554840275847,
+  "mae_tempo_h": 2.33348745563218,
+  "mediana_dt_real_s": 1101.0,
+  "mediana_dt_pred_s": 1084.86669921875,
+  "mae_log10_tempo": 0.33616541972338804,
+  "spearman_tempo": 0.7122016644843238,
+  "mae_tempo_const_mediana_s": 10240.0205659945,
+  "acc_classe_majoritaria": 0.067025664527956,
+  "por_k": {
+   "2": 1.0,
+   "3": 0.857,
+   "4": 0.787,
+   "5": 0.511,
+   "6": 0.709,
+   "7": 0.644,
+   "8": 0.722,
+   "9": 0.74
+  },
+  "sufixo": {
+   "n_casos": 800,
+   "n_prefixos": 13996,
+   "dls": 0.6850634263278097,
+   "acc_1o_simbolo": 0.7957273506716205,
+   "len_real_media": 9.5843098028008,
+   "len_pred_media": 9.537653615318662,
+   "mae_tempo_restante_s": 89079.63277601637,
+   "mae_tempo_restante_d": 1.0310142682409302
+  },
+  "segundos": 758.3211591243744
+ },
+ "real": {
+  "n_predicoes": 443797,
+  "acc_sem_fim": 0.17428108506674947,
+  "acc_com_fim": 0.19716897590565055,
+  "acc_fim": 0.4966517502935669,
+  "top3_sem_fim": 0.3460178321949705,
+  "mae_tempo_s": 144235.54229574095,
+  "mae_tempo_h": 40.065428415483595,
+  "mediana_dt_real_s": 36.569500207901,
+  "mediana_dt_pred_s": 810.924072265625,
+  "mae_log10_tempo": 2.054663810253759,
+  "spearman_tempo": 0.01485793686404149,
+  "mae_tempo_const_mediana_s": 144249.0028823491,
+  "acc_classe_majoritaria": 0.1042838986339646,
+  "por_k": {
+   "2": 0.8888571519248468,
+   "3": 0.5372750642673522,
+   "4": 0.08622933130216763,
+   "5": 0.2929321781078422,
+   "6": 0.21520835316893586,
+   "7": 0.023625797847003905,
+   "8": 0.0019101588615453185,
+   "9": 0.033774429311954665
+  },
+  "sufixo": {
+   "n_casos": 800,
+   "n_prefixos": 10561,
+   "dls": 0.15828089270554932,
+   "acc_1o_simbolo": 0.1693968374206988,
+   "len_real_media": 7.971404223084935,
+   "len_pred_media": 10.121768771896601,
+   "mae_tempo_restante_s": 1243614.7339910648,
+   "mae_tempo_restante_d": 14.393689050822509
+  },
+  "segundos": 1159.4588313102722
+ },
+ "real_aleat": {
+  "n_mapeamentos": 20,
+  "n_casos": 1500,
+  "acc_sem_fim_media": 0.037381327105650605,
+  "acc_sem_fim_dp": 0.029140587464610783,
+  "acc_sem_fim_min": 0.004467685434330101,
+  "acc_sem_fim_max": 0.10519368431740875,
+  "acc_estrutural_na_mesma_amostra": 0.173579732954257
+ }
+}

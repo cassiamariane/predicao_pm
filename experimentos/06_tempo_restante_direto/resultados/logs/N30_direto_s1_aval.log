@@ -1,0 +1,2 @@
+sint_proprio: acc 0.3081 | MAE direto 1.004 d (viés -0.476) | MAE soma 1.444 d (viés -1.425) | 151s
+sint_limpo: acc 0.6490 | MAE direto 0.941 d (viés -0.424) | MAE soma 1.262 d (viés -1.230) | 224s

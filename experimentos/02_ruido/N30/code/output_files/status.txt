@@ -1,0 +1,5 @@
+train exit 0
+modelo escolhido: model_23-3.13.h5
+next exit 0
+suffix exit 0
+acc exit 0

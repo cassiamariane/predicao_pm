@@ -1,0 +1,40 @@
+{
+ "modelo": "N00_direto_s2",
+ "meta": {
+  "seed": 2,
+  "melhor_epoca": 28,
+  "val_loss": 0.9729235873737188,
+  "n_treino": 31124,
+  "n_val": 7780,
+  "batch": 128,
+  "valor_do_caso": false,
+  "log": "N00",
+  "variante": "direto"
+ },
+ "sint_proprio": {
+  "n_casos": 1000,
+  "n_prefixos": 17456,
+  "acc_proxima": 0.8303735105407882,
+  "direto": {
+   "n_prefixos": 17456,
+   "mae_d": 0.8944232077662103,
+   "erro_abs_mediano_d": 0.2614571126302083,
+   "vies_d": -0.6404171411251506,
+   "pct_dentro_tolerancia": 0.5409028414298809,
+   "mae_inicio_d": 1.2039721170202462,
+   "mae_meio_d": 1.112343941173206,
+   "mae_fim_d": 0.4189909984770232
+  },
+  "soma_sufixo": {
+   "n_prefixos": 17456,
+   "mae_d": 1.0032283959022348,
+   "erro_abs_mediano_d": 0.39533340471762196,
+   "vies_d": -0.8587128390664035,
+   "pct_dentro_tolerancia": 0.5119156736938588,
+   "mae_inicio_d": 1.3899468334453515,
+   "mae_meio_d": 1.249103481344897,
+   "mae_fim_d": 0.43704758962934653
+  },
+  "segundos": 222.29655194282532
+ }
+}

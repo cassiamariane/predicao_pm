@@ -1,0 +1,140 @@
+Using TensorFlow backend.
+divisor: 17607.3697983
+divisor2: 108144.417654
+total chars: 26, target chars: 27
+{0: u'\xa2', 1: u'\xa3', 2: u'\xa4', 3: u'\xa5', 4: u'\xa6', 5: u'\xa7', 6: u'\xa8', 7: u'\xa9', 8: u'\xaa', 9: u'\xab', 10: u'\xac', 11: u'\xad', 12: u'\xae', 13: u'\xaf', 14: u'\xb0', 15: u'\xb1', 16: u'\xb2', 17: u'\xb3', 18: u'\xb4', 19: u'\xb5', 20: u'\xb6', 21: u'\xb7', 22: u'\xb8', 23: u'\xb9', 24: u'\xba', 25: u'\xbb'}
+nb sequences: 27330
+Vectorization...
+num features: 31
+Build model...
+Train on 21864 samples, validate on 5466 samples
+Epoch 1/500
+ - 145s - loss: 3.7496 - act_output_loss: 2.7475 - time_output_loss: 1.0021 - val_loss: 3.5073 - val_act_output_loss: 2.4871 - val_time_output_loss: 1.0201
+Epoch 2/500
+ - 142s - loss: 3.4235 - act_output_loss: 2.4974 - time_output_loss: 0.9261 - val_loss: 3.3726 - val_act_output_loss: 2.3861 - val_time_output_loss: 0.9865
+Epoch 3/500
+ - 167s - loss: 3.3387 - act_output_loss: 2.4283 - time_output_loss: 0.9104 - val_loss: 3.3052 - val_act_output_loss: 2.3356 - val_time_output_loss: 0.9696
+Epoch 4/500
+ - 199s - loss: 3.2968 - act_output_loss: 2.3965 - time_output_loss: 0.9003 - val_loss: 3.2751 - val_act_output_loss: 2.3152 - val_time_output_loss: 0.9598
+Epoch 5/500
+ - 442s - loss: 3.2665 - act_output_loss: 2.3738 - time_output_loss: 0.8927 - val_loss: 3.2600 - val_act_output_loss: 2.2984 - val_time_output_loss: 0.9616
+Epoch 6/500
+ - 422s - loss: 3.2470 - act_output_loss: 2.3589 - time_output_loss: 0.8881 - val_loss: 3.2249 - val_act_output_loss: 2.2865 - val_time_output_loss: 0.9384
+Epoch 7/500
+ - 293s - loss: 3.2249 - act_output_loss: 2.3400 - time_output_loss: 0.8849 - val_loss: 3.2420 - val_act_output_loss: 2.2907 - val_time_output_loss: 0.9513
+Epoch 8/500
+ - 179s - loss: 3.2083 - act_output_loss: 2.3287 - time_output_loss: 0.8796 - val_loss: 3.1940 - val_act_output_loss: 2.2694 - val_time_output_loss: 0.9246
+Epoch 9/500
+ - 174s - loss: 3.1902 - act_output_loss: 2.3150 - time_output_loss: 0.8752 - val_loss: 3.2079 - val_act_output_loss: 2.2689 - val_time_output_loss: 0.9390
+Epoch 10/500
+ - 166s - loss: 3.1724 - act_output_loss: 2.3033 - time_output_loss: 0.8690 - val_loss: 3.1760 - val_act_output_loss: 2.2684 - val_time_output_loss: 0.9076
+Epoch 11/500
+ - 167s - loss: 3.1573 - act_output_loss: 2.2912 - time_output_loss: 0.8661 - val_loss: 3.1882 - val_act_output_loss: 2.2648 - val_time_output_loss: 0.9234
+Epoch 12/500
+ - 166s - loss: 3.1483 - act_output_loss: 2.2875 - time_output_loss: 0.8608 - val_loss: 3.1949 - val_act_output_loss: 2.2550 - val_time_output_loss: 0.9400
+Epoch 13/500
+ - 128s - loss: 3.1427 - act_output_loss: 2.2810 - time_output_loss: 0.8618 - val_loss: 3.1661 - val_act_output_loss: 2.2540 - val_time_output_loss: 0.9122
+Epoch 14/500
+ - 127s - loss: 3.1204 - act_output_loss: 2.2671 - time_output_loss: 0.8534 - val_loss: 3.1679 - val_act_output_loss: 2.2582 - val_time_output_loss: 0.9097
+Epoch 15/500
+ - 134s - loss: 3.1239 - act_output_loss: 2.2677 - time_output_loss: 0.8562 - val_loss: 3.1624 - val_act_output_loss: 2.2602 - val_time_output_loss: 0.9022
+Epoch 16/500
+ - 148s - loss: 3.1057 - act_output_loss: 2.2607 - time_output_loss: 0.8450 - val_loss: 3.1947 - val_act_output_loss: 2.2565 - val_time_output_loss: 0.9382
+Epoch 17/500
+ - 131s - loss: 3.1026 - act_output_loss: 2.2541 - time_output_loss: 0.8485 - val_loss: 3.1545 - val_act_output_loss: 2.2496 - val_time_output_loss: 0.9050
+Epoch 18/500
+ - 129s - loss: 3.0939 - act_output_loss: 2.2461 - time_output_loss: 0.8478 - val_loss: 3.1768 - val_act_output_loss: 2.2469 - val_time_output_loss: 0.9299
+Epoch 19/500
+ - 127s - loss: 3.0853 - act_output_loss: 2.2444 - time_output_loss: 0.8409 - val_loss: 3.1570 - val_act_output_loss: 2.2423 - val_time_output_loss: 0.9147
+Epoch 20/500
+ - 128s - loss: 3.0719 - act_output_loss: 2.2315 - time_output_loss: 0.8405 - val_loss: 3.1668 - val_act_output_loss: 2.2464 - val_time_output_loss: 0.9203
+Epoch 21/500
+ - 127s - loss: 3.0757 - act_output_loss: 2.2341 - time_output_loss: 0.8416 - val_loss: 3.1447 - val_act_output_loss: 2.2353 - val_time_output_loss: 0.9094
+Epoch 22/500
+ - 127s - loss: 3.0657 - act_output_loss: 2.2314 - time_output_loss: 0.8343 - val_loss: 3.1561 - val_act_output_loss: 2.2448 - val_time_output_loss: 0.9113
+Epoch 23/500
+ - 130s - loss: 3.0617 - act_output_loss: 2.2255 - time_output_loss: 0.8362 - val_loss: 3.1297 - val_act_output_loss: 2.2406 - val_time_output_loss: 0.8891
+Epoch 24/500
+ - 129s - loss: 3.0480 - act_output_loss: 2.2136 - time_output_loss: 0.8344 - val_loss: 3.1652 - val_act_output_loss: 2.2457 - val_time_output_loss: 0.9195
+Epoch 25/500
+ - 127s - loss: 3.0407 - act_output_loss: 2.2063 - time_output_loss: 0.8345 - val_loss: 3.1673 - val_act_output_loss: 2.2445 - val_time_output_loss: 0.9228
+Epoch 26/500
+ - 127s - loss: 3.0371 - act_output_loss: 2.2022 - time_output_loss: 0.8350 - val_loss: 3.1388 - val_act_output_loss: 2.2406 - val_time_output_loss: 0.8981
+Epoch 27/500
+ - 129s - loss: 3.0313 - act_output_loss: 2.1966 - time_output_loss: 0.8347 - val_loss: 3.1786 - val_act_output_loss: 2.2567 - val_time_output_loss: 0.9219
+Epoch 28/500
+ - 127s - loss: 3.0289 - act_output_loss: 2.1965 - time_output_loss: 0.8324 - val_loss: 3.1441 - val_act_output_loss: 2.2446 - val_time_output_loss: 0.8995
+Epoch 29/500
+ - 127s - loss: 3.0157 - act_output_loss: 2.1899 - time_output_loss: 0.8258 - val_loss: 3.1663 - val_act_output_loss: 2.2526 - val_time_output_loss: 0.9137
+Epoch 30/500
+ - 130s - loss: 3.0144 - act_output_loss: 2.1842 - time_output_loss: 0.8302 - val_loss: 3.1749 - val_act_output_loss: 2.2593 - val_time_output_loss: 0.9155
+Epoch 31/500
+ - 131s - loss: 3.0148 - act_output_loss: 2.1808 - time_output_loss: 0.8340 - val_loss: 3.1759 - val_act_output_loss: 2.2547 - val_time_output_loss: 0.9212
+Epoch 32/500
+ - 128s - loss: 3.0076 - act_output_loss: 2.1799 - time_output_loss: 0.8278 - val_loss: 3.1597 - val_act_output_loss: 2.2558 - val_time_output_loss: 0.9039
+Epoch 33/500
+ - 128s - loss: 3.0021 - act_output_loss: 2.1739 - time_output_loss: 0.8282 - val_loss: 3.1704 - val_act_output_loss: 2.2567 - val_time_output_loss: 0.9137
+Epoch 34/500
+ - 127s - loss: 2.9549 - act_output_loss: 2.1386 - time_output_loss: 0.8162 - val_loss: 3.1505 - val_act_output_loss: 2.2475 - val_time_output_loss: 0.9031
+Epoch 35/500
+ - 128s - loss: 2.9514 - act_output_loss: 2.1369 - time_output_loss: 0.8145 - val_loss: 3.1704 - val_act_output_loss: 2.2536 - val_time_output_loss: 0.9167
+Epoch 36/500
+ - 128s - loss: 2.9380 - act_output_loss: 2.1257 - time_output_loss: 0.8122 - val_loss: 3.1615 - val_act_output_loss: 2.2512 - val_time_output_loss: 0.9103
+Epoch 37/500
+ - 127s - loss: 2.9269 - act_output_loss: 2.1124 - time_output_loss: 0.8145 - val_loss: 3.1773 - val_act_output_loss: 2.2600 - val_time_output_loss: 0.9172
+Epoch 38/500
+ - 129s - loss: 2.9245 - act_output_loss: 2.1168 - time_output_loss: 0.8077 - val_loss: 3.1710 - val_act_output_loss: 2.2565 - val_time_output_loss: 0.9145
+Epoch 39/500
+ - 130s - loss: 2.9268 - act_output_loss: 2.1103 - time_output_loss: 0.8165 - val_loss: 3.1742 - val_act_output_loss: 2.2610 - val_time_output_loss: 0.9132
+Epoch 40/500
+ - 127s - loss: 2.9172 - act_output_loss: 2.1075 - time_output_loss: 0.8097 - val_loss: 3.1752 - val_act_output_loss: 2.2591 - val_time_output_loss: 0.9161
+Epoch 41/500
+ - 128s - loss: 2.9041 - act_output_loss: 2.0922 - time_output_loss: 0.8119 - val_loss: 3.1798 - val_act_output_loss: 2.2646 - val_time_output_loss: 0.9152
+Epoch 42/500
+ - 128s - loss: 2.9050 - act_output_loss: 2.0972 - time_output_loss: 0.8078 - val_loss: 3.1779 - val_act_output_loss: 2.2678 - val_time_output_loss: 0.9101
+Epoch 43/500
+ - 129s - loss: 2.8944 - act_output_loss: 2.0886 - time_output_loss: 0.8058 - val_loss: 3.1959 - val_act_output_loss: 2.2718 - val_time_output_loss: 0.9241
+Epoch 44/500
+ - 191s - loss: 2.8747 - act_output_loss: 2.0696 - time_output_loss: 0.8050 - val_loss: 3.1924 - val_act_output_loss: 2.2671 - val_time_output_loss: 0.9252
+Epoch 45/500
+ - 162s - loss: 2.8629 - act_output_loss: 2.0575 - time_output_loss: 0.8054 - val_loss: 3.1880 - val_act_output_loss: 2.2719 - val_time_output_loss: 0.9162
+Epoch 46/500
+ - 151s - loss: 2.8633 - act_output_loss: 2.0653 - time_output_loss: 0.7980 - val_loss: 3.1968 - val_act_output_loss: 2.2760 - val_time_output_loss: 0.9208
+Epoch 47/500
+ - 149s - loss: 2.8536 - act_output_loss: 2.0575 - time_output_loss: 0.7961 - val_loss: 3.1992 - val_act_output_loss: 2.2768 - val_time_output_loss: 0.9224
+Epoch 48/500
+ - 148s - loss: 2.8602 - act_output_loss: 2.0573 - time_output_loss: 0.8029 - val_loss: 3.2064 - val_act_output_loss: 2.2816 - val_time_output_loss: 0.9248
+Epoch 49/500
+ - 148s - loss: 2.8469 - act_output_loss: 2.0545 - time_output_loss: 0.7925 - val_loss: 3.2113 - val_act_output_loss: 2.2835 - val_time_output_loss: 0.9278
+Epoch 50/500
+ - 150s - loss: 2.8479 - act_output_loss: 2.0452 - time_output_loss: 0.8027 - val_loss: 3.2143 - val_act_output_loss: 2.2863 - val_time_output_loss: 0.9280
+Epoch 51/500
+ - 148s - loss: 2.8433 - act_output_loss: 2.0464 - time_output_loss: 0.7969 - val_loss: 3.2072 - val_act_output_loss: 2.2885 - val_time_output_loss: 0.9187
+Epoch 52/500
+ - 147s - loss: 2.8376 - act_output_loss: 2.0417 - time_output_loss: 0.7959 - val_loss: 3.2106 - val_act_output_loss: 2.2881 - val_time_output_loss: 0.9225
+Epoch 53/500
+ - 149s - loss: 2.8386 - act_output_loss: 2.0431 - time_output_loss: 0.7954 - val_loss: 3.2227 - val_act_output_loss: 2.2902 - val_time_output_loss: 0.9324
+Epoch 54/500
+ - 149s - loss: 2.8267 - act_output_loss: 2.0331 - time_output_loss: 0.7935 - val_loss: 3.2105 - val_act_output_loss: 2.2880 - val_time_output_loss: 0.9225
+Epoch 55/500
+ - 148s - loss: 2.8203 - act_output_loss: 2.0264 - time_output_loss: 0.7939 - val_loss: 3.2131 - val_act_output_loss: 2.2938 - val_time_output_loss: 0.9193
+Epoch 56/500
+ - 150s - loss: 2.8071 - act_output_loss: 2.0126 - time_output_loss: 0.7945 - val_loss: 3.2205 - val_act_output_loss: 2.2990 - val_time_output_loss: 0.9215
+Epoch 57/500
+ - 151s - loss: 2.8038 - act_output_loss: 2.0138 - time_output_loss: 0.7899 - val_loss: 3.2215 - val_act_output_loss: 2.2975 - val_time_output_loss: 0.9239
+Epoch 58/500
+ - 148s - loss: 2.8070 - act_output_loss: 2.0160 - time_output_loss: 0.7910 - val_loss: 3.2240 - val_act_output_loss: 2.3002 - val_time_output_loss: 0.9238
+Epoch 59/500
+ - 151s - loss: 2.8048 - act_output_loss: 2.0132 - time_output_loss: 0.7916 - val_loss: 3.2220 - val_act_output_loss: 2.3005 - val_time_output_loss: 0.9214
+Epoch 60/500
+ - 147s - loss: 2.8056 - act_output_loss: 2.0153 - time_output_loss: 0.7903 - val_loss: 3.2267 - val_act_output_loss: 2.2990 - val_time_output_loss: 0.9277
+Epoch 61/500
+ - 148s - loss: 2.8038 - act_output_loss: 2.0147 - time_output_loss: 0.7891 - val_loss: 3.2236 - val_act_output_loss: 2.3033 - val_time_output_loss: 0.9202
+Epoch 62/500
+ - 151s - loss: 2.8003 - act_output_loss: 2.0065 - time_output_loss: 0.7938 - val_loss: 3.2280 - val_act_output_loss: 2.3020 - val_time_output_loss: 0.9259
+Epoch 63/500
+ - 153s - loss: 2.8060 - act_output_loss: 2.0128 - time_output_loss: 0.7932 - val_loss: 3.2290 - val_act_output_loss: 2.3061 - val_time_output_loss: 0.9229
+Epoch 64/500
+ - 149s - loss: 2.7927 - act_output_loss: 2.0051 - time_output_loss: 0.7876 - val_loss: 3.2319 - val_act_output_loss: 2.3054 - val_time_output_loss: 0.9264
+Epoch 65/500
+ - 149s - loss: 2.7918 - act_output_loss: 2.0004 - time_output_loss: 0.7914 - val_loss: 3.2365 - val_act_output_loss: 2.3096 - val_time_output_loss: 0.9269

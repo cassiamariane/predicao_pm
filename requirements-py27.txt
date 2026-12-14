@@ -1,0 +1,11 @@
+# Python 2.7.15 (Linux ou WSL): experimentos 01 a 03, com o código original de Tax et al.
+numpy==1.13.3
+tensorflow==1.6.0
+keras==2.1.6
+grpcio==1.30.0
+h5py==2.10.0
+scikit-learn==0.20.4
+matplotlib==2.2.5
+jellyfish==0.6.1
+distance
+unicodecsv

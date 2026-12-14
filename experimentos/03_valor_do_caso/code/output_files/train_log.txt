@@ -1,0 +1,13 @@
+Using TensorFlow backend.
+divisor: 12505.9818711
+divisor2: 120647.887937
+total chars: 26, target chars: 27
+{0: u'\xa2', 1: u'\xa3', 2: u'\xa4', 3: u'\xa5', 4: u'\xa6', 5: u'\xa7', 6: u'\xa8', 7: u'\xa9', 8: u'\xaa', 9: u'\xab', 10: u'\xac', 11: u'\xad', 12: u'\xae', 13: u'\xaf', 14: u'\xb0', 15: u'\xb1', 16: u'\xb2', 17: u'\xb3', 18: u'\xb4', 19: u'\xb5', 20: u'\xb6', 21: u'\xb7', 22: u'\xb8', 23: u'\xb9', 24: u'\xba', 25: u'\xbb'}
+nb sequences: 38904
+Vectorization...
+num features: 32
+Build model...
+Train on 31123 samples, validate on 7781 samples
+Epoch 1/500
+ - 118s - loss: 2.0517 - act_output_loss: 1.0618 - time_output_loss: 0.9899 - val_loss: 1.3852 - val_act_output_loss: 0.4615 - val_time_output_loss: 0.9238
+Epoch 2/500

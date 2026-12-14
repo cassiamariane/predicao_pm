@@ -1,0 +1,44 @@
+{
+  "casos":3000,
+  "eventos":58360,
+  "variantes":1179,
+  "atividades_ausentes":[
+
+  ],
+  "cobertura_caminhos":{
+    "retrabalho_B_C_D_E":0.1493333333,
+    "retorno_a_Q":0.1413333333,
+    "repeticao_Z":0.058,
+    "ramo_M_N":0.482,
+    "ramo_O":0.518,
+    "ramo_W":0.3346666667,
+    "ramo_U_V":0.4553333333,
+    "final_R":0.1386666667,
+    "final_S":0.136,
+    "final_Z":0.7253333333
+  },
+  "casos_com_ramos_paralelos_sobrepostos":0.488,
+  "carga_ofertada":{
+    "Operacional":0.5118023864,
+    "Analista":0.580562195,
+    "Especialista":0.8282069704
+  },
+  "carga_especialista_esperada_min_por_caso":156.0376276234,
+  "carga_especialista_medida_min_por_caso":156.1074329727,
+  "espera_media_min":{
+    "Analista":53.8355585972,
+    "Especialista":1067.6598305697,
+    "Operacional":227.6539561108,
+    "Sistema":0.0
+  },
+  "duracao_caso_min":{
+    "0.5":3661.4940987319,
+    "0.9":7105.8174502458
+  },
+  "violacoes":{
+    "ordem_temporal":0,
+    "precedencia":0,
+    "recurso_sobreposto":0,
+    "fora_expediente":0
+  }
+}

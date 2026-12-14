@@ -1,0 +1,9 @@
+# Python 3.13: gerador, testes, experimentos 00 e 04 a 06 e figuras
+numpy
+pandas
+simpy
+pm4py
+scikit-learn
+pytest
+torch==2.13.0
+matplotlib
